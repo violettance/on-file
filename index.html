@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4f4f0">
+  <meta name="description" content="On File is a collection of tools and references for making things on the web.">
+  <title>On File · Tools and references</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./catalog.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link sr-only" href="#catalog">Skip to resources</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./index.html" aria-label="On File home">
+        <span class="brand-mark" aria-hidden="true"></span>On File
+      </a>
+      <p class="last-updated">Last updated <time datetime="2026-12-10">Dec 10, 2026</time></p>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="search-heading">
+      <h1 id="search-heading">What are you working on?</h1>
+      <label class="search">
+        <span class="search-icon" aria-hidden="true"></span>
+        <span class="sr-only">Search the library</span>
+        <input class="search-input" id="search" type="search" placeholder="Search for a tool, topic or idea" autocomplete="off">
+      </label>
+      <div class="suggestions" aria-label="Suggested searches">
+        <button type="button" class="button" data-suggestion="Mascot animation">Mascot animation</button>
+        <button type="button" class="button" data-suggestion="Video production">Video production</button>
+        <button type="button" class="button" data-suggestion="App Store optimization">App Store optimization</button>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="results-heading">
+      <div class="section-head">
+        <h2 id="results-heading">Explore the library</h2>
+        <div class="results-controls">
+          <p class="results-count" id="results-count" role="status"></p>
+          <label class="sort-control">
+            <span>Sort by date</span>
+            <select class="sort-select" id="sort">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <nav class="topics" id="topics" aria-label="Browse by topic"></nav>
+      <div class="resource-grid" id="resources"></div>
+      <p class="empty" id="empty" hidden>No matches. Try another search or topic.</p>
+      <button type="button" class="button more" id="more" hidden>Show more</button>
+      <noscript><p class="empty">Enable JavaScript to browse the library.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="shell site-footer"><span>On File</span><a href="#search">Back to search</a></footer>
+</body>
+</html>
